@@ -1,0 +1,1 @@
+How-to use the ReactPoll cog to make an embedded poll:
