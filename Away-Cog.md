@@ -1,0 +1,1 @@
+### **Away Cog explained - including other status messages for away types**
