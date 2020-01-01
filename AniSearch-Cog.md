@@ -1,0 +1,1 @@
+### How-to use the AniSearch cog to find the anime your looking for:
