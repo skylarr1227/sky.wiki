@@ -1,0 +1,1 @@
+### How-to use Skybot's Dictionary Cog with real examples:
